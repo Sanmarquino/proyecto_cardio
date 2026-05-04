@@ -35,3 +35,5 @@ f013817 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
 21923be feat: cargar dataset cardiovascular desde UCI
 9e211f3 chore: agregar notebook principal del pipeline
 14cf293 chore: inicializar estructura del proyecto cardio
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
