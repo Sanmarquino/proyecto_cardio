@@ -27,3 +27,11 @@ Los datos se descargan automáticamente en la primera celda.
     README.md       Descripción del proyecto
     .gitignore      Archivos excluidos del control de versiones
 
+## Historial de la Fase 1
+
+f013817 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
+1600e64 feat: limpieza de valores invalidos y duplicados
+87fda48 feat: inspeccion inicial del dataset
+21923be feat: cargar dataset cardiovascular desde UCI
+9e211f3 chore: agregar notebook principal del pipeline
+14cf293 chore: inicializar estructura del proyecto cardio
